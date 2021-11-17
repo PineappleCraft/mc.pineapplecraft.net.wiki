@@ -1,2 +1,2 @@
-Plugins:
-Towny
+# Plugins:
+- Towny
